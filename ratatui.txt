@@ -18,13 +18,13 @@
 0xble/codex
 0xble/hindsight
 0xeae3f7c0/mono
+0xi4o/zilean
 0xsarawut/base
 0xsarawut/builder-mev-block-rewards
 0xsarawut/codex
 0xsarawut/foundry
 0xsarawut/grok-build-https-console.x.ai-team-6fdeb789-e3c0-412a-b815-a8badea706be
 1-800-CASUALME/twin
-100monkeys-ai/zaru-cli
 100yenadmin/codex
 1Money-Co/reth
 1bit-MONSTER/engine
@@ -86,11 +86,13 @@ Activ8AI/Google-Workspace-CLI-
 Acture/foch
 Adafede/dioxus
 AdamIsNotAlex/fccli
+AdamL-Microsoft/onefuzz
 AdarshJ173/velt
 AddnessTech/Addness-cli
 Adega318/gauger-rs
 Adeolu05/zechub
 Adeolu05/zechub-wiki
+AfaanBilal/sorting-visualizer
 Agenxy/remap
 Aggriver/ClickHouse
 AhmedowM/kanariv
@@ -119,6 +121,7 @@ Altinity/ClickHouse
 Alzxcvb/everything-claude-code
 Amet13/proofback
 AmirulAndalib/srv-mon-term
+AmmarAbouZor/tui-journal
 AmplifiedEngineer/playbook
 AndrejOrsula/atune
 AndrejOrsula/gymnasium_rs
@@ -148,6 +151,7 @@ Archasion/tally
 ArchiveBox/archivebox-proxy
 Arengard/sqlterm
 ArtemShramko/quey
+Arties-Templates/tui-rs-template
 Arven-Labs/warden
 Asketisch/ZhuYe
 Astrivya/memnoth
@@ -211,11 +215,14 @@ BrainGnosis/openfang
 BrainerVirus/mochi
 Brainwires/ratatui-interact
 Brainwires/rullama-framework
+BrayanOrteg/aegis
+Brian-Catcow-B/tui-dungeon-raid
 BrianNguyen29/tiny-corgi
 BrunoHoinacki/claude-code-top
 BuildTestRunLabs/pingr
 BvioTech/violoop-mem-ov
 By-Koy/ToBeDone
+Byron/tui-crates
 ByteAsk/cli
 CAPDESIS/omnimon
 CJHwong/lazy-take-notes
@@ -237,6 +244,7 @@ Capsize-Games/airunner
 Capsulsaurus/Capsule
 CartoDB/martin
 Casadororo/deck
+Casadororo/leme
 Castrozan/.dotfiles
 CatMoeCircle/Fuyu-Bot
 Cazorlas/Paper.Claude-switcher
@@ -280,6 +288,7 @@ ClickHouse/otel-arrow
 Cloud370/kuku
 CloudLLM-ai/mentischat
 CloudNavision/OpenVikingCP-cnav
+Code-Militia/jirust
 CodeCavePro/DeskVNC
 CoffeemanHell/p2pr
 CoffeemanHell/re-la
@@ -316,9 +325,11 @@ DaedalGames/bevy
 Dainty-Lass/Dainty-Lass
 Daksh14/croc-look
 DamionAzure/lo-suite
+DanNixon/satori
 DangerousMindsAi/grok-build
 DangoSys/buckyball
 DanijelTech/Forksploit-open
+Dark-Alex-17/managarr
 DarkWaveLabs/rtop
 DarklightGames/usagi
 DarrylGamroth/pipewireao-gui
@@ -337,6 +348,7 @@ Designalli/optimism
 Deus73/DragonOS
 DevSingh05/Shadowbook
 Devace-93/wars
+DevinLeamy/Daila
 DhvanilPatel/permanent-underclass
 DilaDeniz/multiomics
 DioxusLabs/dioxus
@@ -397,8 +409,10 @@ FAL1989/codex
 FFrXstDeVv/DSS
 FPGArtktic/NIHarness
 FPGArtktic/hyprtilt
+FSMaxB/baby-name-tournament
 FZDSLR/nur-pkgs
 Fair-path-llc/Open-Agent-Skills-Master-Library
+FakeMichau/lma
 FalkorDB/rig
 Far-Beyond-Pulsar/Pulsar-Native
 Fatuousnerd/Starter-Templates
@@ -426,6 +440,7 @@ FuBangkun/GalacticraftTools
 FugginOld-ADSB/adsb-xng
 G-0-B/exo
 GabriWar/bootvine
+Gage-Technologies/embedding-server
 GalaxyBlender/orchion
 GaloyMoney/drua
 Game-Tek/Byte-Engine
@@ -452,6 +467,8 @@ Gigas002/tgrs
 Gigisanta/uzu
 Gilamonster-Foundation/agent-mesh
 GitSquared/altitude
+GitoxideLabs/gitoxide
+GitoxideLabs/prodash
 GlobalPlatform/TPS-API-Reference-Implementations
 Go-Go-Computers-LLC/posthog
 GoZippy/RuVector
@@ -476,6 +493,7 @@ Guilherme-Weber/compact-runner
 Guilherme-Weber/wintop
 GuillemCastro/mot
 GunduLabs/gaze
+Gus-Eisen/ringer
 HORNET-Storage/git-antioxidant
 HamidRezaAshkiyan/clop-rs
 HamidRezaAshkiyan/folio
@@ -576,7 +594,6 @@ JonasAtelier/termcode
 JonasAtelier/termdisk
 JoyoMDEV/session-tui
 Jrdelt/meow
-Jules-Python-exness-Robot/LengKundee
 Julian/Roche
 Jurassic001/rev
 Justar96/bake
@@ -592,6 +609,7 @@ KTKR-DSK/jj
 KaBankz/slopmax
 Kaan88/claude-switch
 KadonWills/agent-harness
+KaiHa/powsup
 KaijuKiller/app_killer
 KaijuKiller/bot_killer
 KaijuKiller/chat_killer
@@ -622,9 +640,12 @@ Konstankino/aegis
 KooshaPari/PhenoShared
 KoraFiveM/kora-installer
 KristofferRisa/ghdeck
+Kryszak/penny
 Ktesio/hekma
+Kyagara/crescent
 KyleDerZweite/p2p-cli
 LAOUUUUU/casual
+LAPKB/PMcore
 LD-Platform/Xenomorph
 LHagfoss/rustcode
 LIghtJUNction/readme
@@ -642,8 +663,10 @@ LazyGreed/agyva
 LazyGreed/kanade
 LeHuman/bandmix
 LemonNad/codex
+LeoRiether/tori
 Leofltt/Kairos
 Leon-Frenzl/Skulls-And-Bones
+LeoniePhiline/showcase-dl
 Leonisaurov/content-7z
 LiShuMing/xlab
 Librazy/sigrund
@@ -673,6 +696,7 @@ MD2SA/portalis
 MFJG-LABS/tensorzero
 Ma27/nixpkgs
 MaartenStaa/lua_interpreter
+Macchina-CLI/macchina
 MahdiAkrami01/temper
 MahyarNemati/pcap-tui
 Mai0313/routeopt
@@ -700,7 +724,6 @@ McOmokaro/McHarness
 Me42019/CHAOSClaw
 Mearman/kvm-control
 MehmetCanWT/sonata
-MelsRoughSketch/annodiff
 MemerGamer/nodash
 Mesh-LLM/skippy
 Metis-Avionics/theLiGI
@@ -737,6 +760,7 @@ NETIX-AI-OSS/netix-simulator
 NVIDIA/kumo-engine
 NVNM-Chain/nvnmchain-tempo
 NYTEMODEONLY/buzz
+Narfinger/TheoryGrabber
 Natsu-B/probe-rs
 Ndles/nerdfleet
 NeQuissimus/nixpkgs
@@ -785,12 +809,14 @@ Orad/warp
 Orland00/buzz
 OseSem/hon
 Oteryn/Oteryn-Game
+OtusTeam/Rust-Developer-Basic
 OwO-Workshop/owo-harness
 P0r0ro/pova
 PIG-IT-Team/peak-jan
 PJC-64/agc
 PJC-64/rmoria
 PMolina00/sentinux
+PRAVEENCHOURASIA01/mayfly
 PRODG-XYZ/spacedrive
 PacktPublishing/Rewrite-it-in-Rust_Andrew-Gauger
 Palbahngmiyine/Hamn
@@ -942,6 +968,7 @@ Steaming-Fresh/everything-claude-code
 SteeZyT33/STQueue
 SteelCrab/podbag
 Stewy8506/Hex-Agent
+StratusFearMe21/dotfiles
 SubhrajyotiSen/nixpkgs
 Supadoopa/everything-claude-code
 Supadoopa/llmfit
@@ -984,6 +1011,8 @@ TheLunatic1/Glyph
 TheMedpreneur/dioxus
 TheMedpreneur/posthog
 TheNeuralCube/herdr
+TheRakeshPurohit/gitui
+TheRakeshPurohit/ttyper
 TheStreamCode/chutes-build
 Theoremrs/Theorem-UI
 Thiapalm/iocc
@@ -1019,6 +1048,7 @@ TurtleMcTurtle/openinterpreter
 TypoAtLineZero/dkb-analyze
 TysonLabs/lazyide
 TzzJokerzzT/omarchy-control-center
+UMDBPP/PacketRaven
 USAREUR-AF/goatcore
 Unique-Divine/dotfiles
 UniverLab/harness-canopy
@@ -1066,6 +1096,7 @@ Witti/sshire
 Wow-01/ECC
 Xangel0s/ozygram
 Xapadoan/TheBook
+Xithrius/twitch-tui
 XopoIII/chipacabra
 YangKuoshih/jcode
 Yattalo/cmux
@@ -1101,7 +1132,6 @@ achirothmane/OpenShell
 achirothmane/grok-build
 achirothmane/microduck
 achirothmane/worktrunk
-aclater/chiltuipa
 acyclic-labs/sdk
 adRise/omnigent
 adallabrida-qa/ECC
@@ -1155,7 +1185,10 @@ alDuncanson/lum
 alankatanoisi/codex
 alanopen816-cpu/reaper-rust
 alanosinet/openinterpreter
+albatrossflyon-coder/herdr
+albatrossflyon-coder/hindsight
 albinlju/slussa
+aldenh-iss/vmfs6-rs
 aldodelgado/pathwatch
 alekrutkowski/ShinyHarbor
 aleksandara/herdr-omni-launcher
@@ -1172,6 +1205,7 @@ allenai/omnigent
 alliecatowo/allie-code
 alliecatowo/ticket-master
 almightychang/workit
+alpha-tango-kilo/imdb-id
 alphabet-h/ai-cu
 alpwrk/alaska
 alt-research/base
@@ -1191,7 +1225,7 @@ amreshh/kEye
 amruthpillai/rulescan
 an4tman/giants-drink
 analogsea/gitoxide
-anantshri/OpenShell
+anas-contribs/gpg-tui
 anbani/anbani
 anchapin/fluxion
 anclab-automation/ECC
@@ -1217,6 +1251,7 @@ anshik-sys/codex
 antgroup/ai-vision
 anthony-jabbour/gitcko
 anund/nixpkgs
+aome510/spotify-player
 apache/maka
 apeirora/weaver
 aphrody-labs/ECC
@@ -1226,6 +1261,7 @@ aphrody-labs/hex
 aphrody-labs/kitesurf
 aphrody-labs/yolo-ui
 apps3k-com/macro
+aprzn123/RiPeN
 aptove/aptove
 arajuuri/moco
 aratan/juego-Mud
@@ -1246,6 +1282,9 @@ as1furrahman/aurora
 asabla/fishnet
 asabla/parakatt
 asafelobotomy/bindle
+aschey/daemon-slayer
+aschey/platune
+aschey/tilia
 aspekt41/Nighthawk
 astail/vozltop
 astral-app/astral
@@ -1281,6 +1320,7 @@ azzizefe/spoofhound
 b070nd/seatwise
 b0x207/system
 b1tninja-labs/voltkit
+babak-kh/restopher
 badawsome/downloader
 balsa-asanovic/Bigint-Rust-factorization
 baozdemir/pstsmith
@@ -1320,10 +1360,12 @@ binhu831open/linutil
 birdayz/kaf
 birthdates/fluxlsm
 bitcoincore-dev/ipfs-gh-pages
+bitcreed/gsd-meta-manager
 bitknox/hum
 bitknox/kaeri
 bitshelf/duthub
 bl1nk-bot/blnk
+blacknon/hwatch
 blackpirateapps/quitepaper
 blisspixel/AgentCiv
 blisspixel/retonr
@@ -1372,11 +1414,11 @@ builtwith-intent/intent
 burntsteam/dioxus
 butcherless/rust-learn
 c0d1ngHUB/hindsight
+c0d3-dump/mini-base
 caiobarbosa-ads/vps-tui
 camiloazula/lulu-coding-agent
 canac/chron
 candacelabs/omnigent-copilot-cli
-canonical-ontology2/monad
 canonical/thermite
 capyBearista/decisionbench
 caraveliko/Videodrome
@@ -1396,6 +1438,7 @@ cerebral-archive/autumn
 cerebral-work/autumn-harvest
 cerebral-work/kache
 cerebral-work/rtk
+cestlaviet8438/terminal-arcade
 cestoliv/forest
 cgspeck/xplane-uipc
 chandruscm/runtree
@@ -1414,9 +1457,11 @@ cheesecakeMafia/ai-broker-investing-agent
 cheesecakeMafia/rust-game
 cheeweisoh/hurdler
 chetto1983/Twinova
+chiltuipa/chiltuipa
 chimera-research/infinity
 chimera-research/prime-agent
 ching4098/ad-performance-analytics
+chipsalliance/OmnixtendEndpoint
 chitajohn/Kern
 chriopter/brumm
 chrisdickinson/iv
@@ -1429,6 +1474,9 @@ circlefin/arc-reth
 circuitandchisel/unbiased-app-server
 civitaspo/herdr-linear-agent
 civitaspo/rex-projects
+ckampfe/russ
+ckaznable/bahamut-rs
+ckaznable/poketex
 clankercode/tm-control-mcp
 clement-tourriere/dbcrust
 clewbook/clewbook
@@ -1501,6 +1549,7 @@ cyrill62/openrgb-tui
 czarekkdev/cesaconn
 czechaiio/codex
 d-daemon/framers
+d-roak/argus
 d0whc3r/dclean
 d4rkNinja/trvaru
 daderoode/control-tower
@@ -1520,6 +1569,7 @@ danielexpe/velha-classica
 danieljov/agy-usage
 danielway/nexrad
 danik-tro/redis-rover
+danimelchor/todui
 danlafeir/spindle
 danny-oneal/ss-support-cli
 dannyota/duolane
@@ -1563,6 +1613,7 @@ dennisgr7/snob
 dennislee928/ConfigGuard
 derek-codebridge/russh
 derpyspike/leviculum
+derrickp/krustens
 devFuentesQuijon/ShellMusic
 devRals/Conveys-Game-Of-Life-In-Your-Terminal
 devRals/Langtons-Ant-In-Your-Terminal
@@ -1596,6 +1647,7 @@ discord/vector
 ditfa-dev/ditfa-code-cli
 djunekz/pmcli
 dmarigliano/ECC
+dmcg310/rust-traverse
 dmdhrumilmistry/chitragupta
 dmdhrumilmistry/esp32
 dmdhrumilmistry/kubera
@@ -1611,6 +1663,7 @@ donadiosolutions/codex
 donaldfilimon/maca
 donaldfilimon/wdbx
 donghl/picdu
+donnyquixotic/openclank
 donomii/gitRemind
 dontbeshy90/everything-claude-code
 doordash-oss/omnigent
@@ -1702,6 +1755,7 @@ evanspn/rig-critters
 evanspn/shader-lab
 evanwhittaker/luxe
 evenworkspace/even
+everyrust/everyrust
 evgnomon/uzcode
 ewanc26/esoterica
 exPardus/codex
@@ -1737,6 +1791,7 @@ ferenyl/simplepackageinstaller
 fernandogarzaaa/ape-mcp
 ffimnsr/ee
 fgaz/nixpkgs
+figsoda/mmtc
 fike/sumex
 fitzyracing1/OpenShell
 fitzyracing1/codex
@@ -1767,11 +1822,14 @@ franzudev/master
 freebsd/freebsd-ports
 freebsd/freebsd-ports-kde
 fritzprix/libr-agent
+fritzrehde/watchbind
 frontal-labs/code
 frus-rs/frus
 frust-rs/frust
 fsvm88/rusty-strata
 ftooling/fcode
+fujiapple852/trippy
+funbiscuit/spacedisplay-rs
 funkasaur/clauth
 funktion5/ECC
 fuyuxiang/echo-agent
@@ -1819,6 +1877,7 @@ getwhelk/whelk
 gferris418/turborepo
 ggirelli/witdo
 ggshnikk-sudo/Volt
+ghas-results/OmnixtendEndpoint
 ghostbsd/ghostbsd-ports
 ghostnet-labs/orchy
 ghuntley/geoclass
@@ -1831,11 +1890,13 @@ gigpies/shr-rec
 gilescope/ti
 gilnett/wstrace
 gimlet2/blueide
+gin66/tui-logger
 giolabs/conclave-studio
 git-bahn/git-igitt
 git-krishnabisht/traffic-police
 gitadityakumar/codex
 gitbutlerapp/gitbutler
+gitui-org/gitui
 giveen/Basalt.Forge
 giwa-io/optimism
 gjermundgaraba/herdr
@@ -1858,6 +1919,7 @@ gordonspence/cftui
 gptenv/grok-build
 grackleclub/dawesome
 gradetwo/yeban
+graelo/pumas
 green-ecolution/green-ecolution
 greenbugx/ANSImuz
 greenfield-inc/everyport
@@ -1868,6 +1930,7 @@ gsxhnd/batcher
 gubidonius/viy
 guilherme-vasques-ltda/mexerica-power
 guillaumevergano/zarp
+gulis1/lisTUI
 gurinderu/nix-config
 guttermonk/hitui
 guttermonk/keyring-tui
@@ -1894,6 +1957,7 @@ hasansezertasan/amb
 hashintel/hash
 hassaans/kbx
 hassounah/llm-discovery
+hatoo/oha
 hbro/leeroy
 heavymanto/Manto.FreeDisk
 heavymanto/Manto.RustPad
@@ -1907,6 +1971,7 @@ hellia-be/captui
 hellpuffyt/packetlens
 helyx7/lairz
 herder-sh/herder
+hermannm/gadd
 herominutes/ECC
 hexaquarks/didakt
 hexaquarks/herdr
@@ -1948,7 +2013,6 @@ hugoc10/runtime-arena
 huigang39/abd_foc
 humanitylabs-org/wizard-messenger
 humanunsupervised/rakumux
-humbertopoliti/stems
 hungovercoders/terminal-of-tinsel
 hxmn/confed
 hyein-cbio/buzz
@@ -1965,6 +2029,7 @@ iamandroiduser/posthog
 iamandroiduser/worktrunk
 iamb4uc/opsforge
 iamcaglardogan/everything-claude-code
+iamdb/hifi.rs
 iamnande/senzu-rs
 iamteedoh/batteryDrainTest
 iamteedoh/musicTUI
@@ -1980,6 +2045,7 @@ ignacio127/buzz
 ignaval/twr
 ihabouati-star/jcode
 iiKillish/tui-tunes
+iisulop/cag
 ikey4u/wikit
 ikhsan3adi/lyrachi
 ikiresearch/ecliven-code
@@ -2109,8 +2175,10 @@ joshgallantt/steamcards
 joshka/forgesync
 joshka/ratatui-diff
 joshka/ratatui-github-badge
+joshka/tooters
 joshka/wirewolf
 joshmeads/ai-stack
+joshuamegnauth54/star-torrent
 jossnLi/Operit2
 joydle/Arf
 jpease/gpy
@@ -2147,11 +2215,11 @@ justinszaro/buppers-terminal-gui
 juusolatva/synth
 juv4uk/basalt
 juvinious/wayward-wrangler
+jvanbuel/flowrs
 jvch0512/terminal-soc
 jxoesneon/ciel-ecc
 jyn514/dotfiles
 jyothiprajith1323/TermExplorer
-jzombie/rust-argtuner
 kaairofelipedev/herdr
 kaairofelipedev/rtk
 kaayzouee/rootwatch
@@ -2164,6 +2232,7 @@ kahwee/ratagrid
 kaihuman-hq/kaihuman
 kalbasit/nixpkgs
 kallisti-dev/tracon
+kamiyaa/joshuto
 kanban-rs/kanban
 kannandreams/agent-top
 kanniep/kctl-rs
@@ -2270,6 +2339,7 @@ legend-of-alan/spookery
 lemarier/kitchn
 lemonfiber/lemonfiber
 leonardobetti/malaka
+lesleyrs/tts-tui
 lethallee615/BerlinWallet
 lifteve/porth
 ligature-platform/androgrid-backend
@@ -2279,6 +2349,7 @@ lilith-aster/upe
 lingohub/lingohub-cli
 linkpoolio/op-reth
 linkpoolio/optimism
+lissy93/AdGuardian-Term
 litepodsh/litepod
 littleweirdo-studio/little-weirdo
 lividgreen/thirdeye
@@ -2300,6 +2371,7 @@ lopsided98/nixpkgs
 lorryjovens-hub/claude-rust-desktop
 loudmumble/vibe
 lpm-dev/rust-client
+lthoerner/rush
 lttkiet/filebrowser
 luanluciano93/nexus-bot-stress
 lucasdaddiego/netpeek
@@ -2315,7 +2387,9 @@ lukegb/nixpkgs
 lukeponga-dev/StreamioX
 lulu-berlin/speech-to-text-app
 luojingfeng/Modu-AI-Harness
+luolong/gall
 lurasidone/obscura
+lusingander/stu
 lusoris/hindsight
 luther-io/gitbutler
 luxluth/mtk
@@ -2346,6 +2420,7 @@ manuel-koch/ylva
 marcelpetrick/codingWithGPT
 marcmayol/omoikane
 marcoesposito1988/dependency_runner
+marcograss/portfolio-rebalancer
 marcosmoura/deck
 marieai/marie-ai
 markpitt/claude-skills
@@ -2376,6 +2451,7 @@ mattsaund/tiny
 mattsegura/loop
 mausolusikreatif/maukode
 max-hunts/supreme-notch
+max-niederman/ttyper
 maxgfr/aparte
 maxgfr/otpx
 maximilianpw/linrex
@@ -2398,6 +2474,7 @@ mdismailandaquib-spec/ECC
 meat-proxies/meat-proxies
 meethune/nixdirstat
 melroy89/baremetal-os
+mendelsshop/git_function_history
 meowshed/remeow
 merlos/qued
 mes28io/coool
@@ -2452,6 +2529,7 @@ mindsers/ohmyharness
 minijackson/nixpkgs
 minocorp/mino
 minocorp/opengateway
+misprit7/computerraria
 miuirussia/nixpkgs
 mjamiv/OpenShell
 mjoconr/rVaultSync
@@ -2460,8 +2538,8 @@ mkmik/pull-install-run
 mkmik/todography
 mkmik/vaxpunk
 mkt3/dotfiles
+mlb-rs/mlbt
 mleem97/trebleManager
-mluigi/htui
 mlund/uade-rs
 mmdmcy/BelloSail
 mmhorda/eclipse
@@ -2488,9 +2566,11 @@ mp3wizard/rtk
 mrdmnd/portunus
 mrdushidush/abcc
 mrgnw/spatial-maker
+mrjackwills/oxker
 mrkiko1/peerku
 mshkh-dev/focus
 mt4110/veil-warden
+mtclinton/termdex
 mterron/Distinguished
 mthdOS/exo
 mtorromeo/scudo
@@ -2528,6 +2608,7 @@ navidRashik/jcode
 navyma9988-svg/ECC
 nca-apprentices/jjforge
 ncz-os/zeroclaw
+ndd7xv/heh
 ndx-au/ndu
 ndx-au/resource-cop
 nealhardesty/ptyro
@@ -2581,6 +2662,7 @@ nimeshkummar/codex
 niobe-dev/niobe
 nirmata/openshell
 niuwoai/willdeep-cli
+nix-community/nix-melt
 nixpulvis/nixpulvis.github.io
 niziul/grayjay-export-tui
 nkien0204/duv
@@ -2605,6 +2687,7 @@ norandom/Cyberterm-2077
 norandom/ragflow-mcp
 nostrocket/hypergolic
 notapng/WirelessStreamDeck
+notjedi/localsend-rs
 nplayer89/railway-tui
 nrelab/cognix
 ns2switch/irmind
@@ -2621,17 +2704,19 @@ nunoaleixogoncalves/ccm
 nuphos/nuphos
 nurkert/Humanitl
 nushell/grammar
+nushell/nushell
 nyg/sh
 o0hhs/arikan
 o1crimsor1o/b_for_brahmin
 o1crimsor1o/b_for_item_search
+oacs/yatap
 oakoss/tm
 obbax/buzz-1
 obscuren/strata-zero
 octofhir/fhirpath-rs
 odd-git/dnd-TUI
 oddurs/sprig
-odonckers/botui
+odonckers/pulse
 odonckers/rusteze
 odysseyarm/odyssey
 oevery/nix-config
@@ -2664,7 +2749,11 @@ opgginc/posthog-public-fork
 opnsense/ports
 orca-technologies/orca-nitro
 orda-oss/installer
+orf/gping
 org-zpr/zl-zpr
+orhun/gpg-tui
+orhun/kmon
+orhun/systeroid
 orofarne/meshfox
 osdlc/sitroom
 oskar-przybylski/revim
@@ -2714,6 +2803,7 @@ pbsladek/cnpg-watch
 peaske7/crumb
 pedrobastosribeiro/codex
 pegiadise/sessy
+pegov/qbtui
 perfloop-oss/ClickHouse
 perfloop-oss/foundry
 perfloop-oss/gitoxide
@@ -2760,6 +2850,7 @@ potistudio/aexlo
 ppaperso/heelonbackup
 pq-cybarg/talkrypt
 pranvith-labs/shadow
+preiter93/tui-widget-list
 press-lang/press
 primesec-dev/svix-webhooks-main
 prisma-risk/sqlx
@@ -2787,10 +2878,13 @@ pungoyal/poker
 puranikyashaswin/ferrotensor
 pva2007/rust-stalwart-log-tui
 pva2007/rust-traefik-log-tui
+pvolok/dekit
 py-centric/cordon
 py-centric/lazyflat
 py-centric/lazypod
 py-centric/vigil
+pythops/bouncinamation
+pythops/tenere
 qgymib/wikicc
 qitechgmbh/control
 qmlCoder/pywfn
@@ -2800,6 +2894,7 @@ qorvyx/tmpmail
 qso-graph/qso-graph-dxcluster
 quanghle/ants
 queenstower/herdr
+quffaro/wyd
 quiknode-labs/tip-state-ethereum-reth
 quotaline/quotaline
 quyc07/chat-server
@@ -2829,6 +2924,7 @@ rapidclock/ede
 rarce/herdr-crew
 raspher/nixpkgs
 raspie10032/CODEX-CLI-SWEGCA-VRS-FCC
+ratatui/ansi-to-tui
 raulcorreia7/bof3-player
 raulcorreia7/bof3-tools
 raveensrk/dot
@@ -2838,6 +2934,7 @@ rawnly/bracco
 rawnly/pooh
 raycat-app/raycat
 raylsnetwork/reth
+raylu/git-whence
 rcruzjs/baml
 rdlu/plugii
 reactivepixels/eko
@@ -2865,6 +2962,7 @@ retronew/halftone-pve
 rettui-dev/rettui
 revealtech/sqlx
 rhoriguchi/nixpkgs
+rhysd/tui-textarea
 riKirsti/openwrt-tools
 ricardoraposo/hive-tui
 riesbri/dshrs
@@ -2874,6 +2972,7 @@ rileyseaburg/codetether-agent
 rileyseaburg/codex
 rill-vcs/rill
 rimal-group/platform
+rishadbaniya/hyperblow
 riverai-org/river-pilot
 rixrix/oxidevault
 rjrodger/aless
@@ -2909,6 +3008,7 @@ rpgp/cli
 rphillips/pcast-tui
 rrvsh/patina
 rrvsh/tools
+rsadsb/adsb_deku
 rtgiskard/rivu
 rtk-ai/rtk
 ruckc/ruckcode
@@ -2942,13 +3042,21 @@ sanagnos/taskman
 sandbanks/sqlx
 sanjeevafk/agent-skills
 santoshshinde2012/holdmap
+sarowish/rambt
+sarowish/tsctimer
+sarub0b0/kubetui
 sarvesh4396/regatta
+sarvex/nushell
+sarvex/text-generation-inference
 satoramoto-labs/yahaha
 savfox-ai/savfox
 sawroop1242/Agent-workspace-hub
+sayanarijit/tui-input
+sayanarijit/xplr
 sbharga/rsc
 scale-venture-partners/pane
 schonfinkel/nixpkgs
+schwartx/octoproxy
 scndtnr/workroom
 scope-vcs/scope-vcs
 scorpiofox420-cmd/turborepo
@@ -3071,11 +3179,13 @@ sotola122/rs-term
 souayb/rustZAP
 soumyadipsarkar794-art/ECC
 sovren-software/visage
+spelbryggeriet/brain-assistant
 sphinxid/ocd
 spin-ai/spin-cockpit-harness
 spmaris/atlas
 spmaris/brew-rs
 spool-labs/tape
+spytrap-org/spytrap-adb
 sriman676/WebFilter-proxy
 st-all-one/katu
 st-all-one/ktu
@@ -3200,6 +3310,7 @@ thisisait/nOS
 thmsmtylr/enallagi
 thmswt/stuie
 thomas-bc/fprime-groundkit
+thomas-mauran/tic-tac-toe
 thomasbek3/buzz
 thomaseleff/laura-tui
 thomaslittle/local-ai-kit
@@ -3231,8 +3342,10 @@ tlpinney/mapterm
 tlpinney/skycast
 tmcinerney/devdeck
 tmgr-dev/frontend
+todoesverso/logss
 tokenharbor/thcode-tui
 tokensave-dev/tokensave-cli
+tokio-rs/console
 tomada1114/agent-cron
 tomada1114/bunshin
 tomada1114/loadtop
@@ -3285,6 +3398,8 @@ ulaas/soyuz
 ulaskizilay/sweep
 ulkden/stede.md
 ultradotdev/tide
+ulyssa/iamb
+ulyssa/modalkit
 umi-labs/porter
 unclefroob/maraetai-tui
 unclefroob/maraetai-tui-mac
@@ -3301,6 +3416,7 @@ urda-forks/codex
 usecornercase/cornercase-terminal
 useful-machinery/cli
 usezn/zn
+uttarayan21/color-to-tui
 v-oleg/herdr-retro
 v0v3s/dungeons-n-terminals
 vagmi/vagmi-tui
@@ -3336,7 +3452,6 @@ victor-software-house/rawr
 victor-software-house/russh
 victorlcampos/cerne
 vietairs/herdr
-vig-os/h5v
 viktorishim/zeroclaw-reference
 vincentzhangz/pvekube
 vishnu-17o7/network-nexus
@@ -3363,6 +3478,7 @@ vyusec/pscon
 vzwjustin/beast-kernel
 w0wl0lxd/n00n
 w62/drift
+wackoisgod/barnacle
 wallago/praline
 wallago/todo
 wamserma/nixpkgs
@@ -3382,6 +3498,8 @@ whoisjayd/blazeserve
 will-molloy/agent-office
 will-molloy/video-tools
 william1010121/token-speed
+willothy/sanguine
+willothy/sanguine-demos
 wim07101993/quego
 wimpysworld/ia-get
 winterweken/sambo
@@ -3427,6 +3545,7 @@ yangshun2005/hindsight-cn
 yankeeinlondon/rusty-biscuit
 yarbschris/Traintime
 yasakei/mewsic
+yashs662/rust_kanban
 yebo-liu/wodu
 yenchang265-afk/OpenViking
 ygorsimoes/zerodeck
@@ -3435,6 +3554,7 @@ yk445kauod-coder/cortex
 yodiyo/macro
 yolomom/demo-ghostprovider
 yonson2/mf
+yosefahab/endl-rc
 yshrsmz/mewgit
 ytheesh96/buzz-app
 yuezk/GlobalProtect-openconnect
@@ -3459,14 +3579,15 @@ zbrad/OpenShell
 zeabur-oss/zeatend
 zeachco/dotfiles
 zealofzebras/macro
+zeenix/gimoji
 zees/dicom-gateway
-zendev-lab/cue
 zeo-workspace/ai-jail
 zeta987/VulnClaw
 zeta987/codex
 zetatez/eix
 zeus-fyi/herdr
 zfogg/zdirstat
+zgrow/spacegame
 zhixuan2333/CH7800_EK
 zhixuli0406/DuDuClaw
 zhoagland/Dealers-Choice
